@@ -35,7 +35,7 @@ Over 20 night shifts, **76 parts were left uninspected, all on 3 nights**: Dec 1
 ### 3. The backlog starts on the day shift
 ![Backlog by shift](images/backlog_by_shift.png)
 
-Supplier deliveries peak during the day (on Tuesday to Saturday, about 775 parts per Shift 1 on average, compared with 577 on Shift 3), so Shift 1 alone left **1,813 parts** for later shifts. On Dec 29, Shift 1 ran ball joints with only 5 inspectors and left 123 parts, and Shift 2 left 131 more.
+Supplier deliveries peak during the day (on Tuesday to Saturday, about 774 parts per Shift 1 on average, compared with 577 on Shift 3), so Shift 1 alone left **1,813 parts** for later shifts. On Dec 29, Shift 1 ran ball joints with only 5 inspectors and left 123 parts, and Shift 2 left 131 more.
 
 ### 4. Root-cause fishbone
 ![Fishbone](images/fishbone_root_cause.png)
