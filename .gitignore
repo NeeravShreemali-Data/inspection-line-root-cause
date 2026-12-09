@@ -1,0 +1,5 @@
+# Course dataset is copyright Conestoga College - not redistributed
+data/*.xlsx
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
